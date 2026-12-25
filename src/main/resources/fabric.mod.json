@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "texturehub",
+  "version": "${version}",
+  "name": "Texture Hub",
+  "description": "Berühmte Texturepacks direkt im Spiel laden, eigene Texturen pixeln und Texturen aus verschiedenen Packs zu einem eigenen Pack mixen.",
+  "authors": ["Texture Hub"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["dev.texturehub.TextureHubClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.4",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
